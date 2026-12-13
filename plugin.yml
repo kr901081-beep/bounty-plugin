@@ -1,0 +1,4 @@
+name: BountyPlugin
+version: 1.0
+main: com.imtox.bounty.BountyPlugin
+api-version: "1.20"
